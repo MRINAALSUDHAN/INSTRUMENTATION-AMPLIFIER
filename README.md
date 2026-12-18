@@ -1,5 +1,5 @@
-# NAME : PREM KUMAR S
-# REG NO : 212225060207
+# NAME : MRINAAL SUDHAN V S
+# REG NO : 212225060170
 # INSTRUMENTATION-AMPLIFIER
 # AIM:
 To construct and test the CMRR of an instrumentation amplifier using op-amp IC741.
